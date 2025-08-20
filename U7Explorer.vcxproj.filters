@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx</Extensions>
+    </Filter>
+    <Filter Include="codex Files">
+      <UniqueIdentifier>{6fe3e525-b8b6-4e11-8975-e4b955f60d3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DlgBar Files">
+      <UniqueIdentifier>{1305e3af-e027-4df7-94e1-ce8e75e9aec8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="U7 Class Files">
+      <UniqueIdentifier>{951d5741-354d-401d-a8f7-c80f45fbb46f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="U7Explorer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="U7ExplorerDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="U7ExplorerView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\cdxCDynamicBar.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\cdxCDynamicDialog.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\cdxCDynamicWnd.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\cdxCDynamicWndEx.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\cdxCSizeIconCtrl.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\scbarcf.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\scbarg.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="codex\SizeCBar.cpp">
+      <Filter>codex Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChunkDlgBar.cpp">
+      <Filter>DlgBar Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapDlg.cpp">
+      <Filter>DlgBar Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteDlgBar.cpp">
+      <Filter>DlgBar Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShapeDlgBar.cpp">
+      <Filter>DlgBar Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Action.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Animator.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Character.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Debug.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Egg.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FlexFile.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Font.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Gump.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapChunk.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapComponent.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Schedule.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShapeFile.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeSensitive.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UseCode.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldClock.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldMap.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldView.cpp">
+      <Filter>U7 Class Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="HexDump.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StrUtil.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="U7Explorer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="U7ExplorerDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="U7ExplorerView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\cdxCDynamicBar.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\cdxCDynamicDialog.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\cdxCDynamicWnd.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\cdxCDynamicWndEx.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\cdxCSizeIconCtrl.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\scbarcf.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\scbarg.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="codex\SizeCBar.h">
+      <Filter>codex Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChunkDlgBar.h">
+      <Filter>DlgBar Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapDlg.h">
+      <Filter>DlgBar Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PaletteDlgBar.h">
+      <Filter>DlgBar Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ShapeDlgBar.h">
+      <Filter>DlgBar Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Action.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Animator.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Character.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Debug.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Egg.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FlexFile.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Font.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fsa.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Gump.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ImageBuffer.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapChunk.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapComponent.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Schedule.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ShapeFile.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StlAStar.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="structs.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeSensitive.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UseCode.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UsecodeValue.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldClock.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldMap.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldView.h">
+      <Filter>U7 Class Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\toolbar1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\toolbar2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\U7Explorer.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\U7ExplorerDoc.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="reflect.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="U7Explorer.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\U7Explorer.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+    <Text Include="u7tech(1.1).txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="res\U7Explorer.manifest" />
+  </ItemGroup>
+</Project>

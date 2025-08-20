@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5C14A258-4CF2-46EF-ADEF-810E94512B0F}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>16.0.35824.211</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>bin\</OutDir>
+    <IntDir>Debug\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>Release\</OutDir>
+    <IntDir>Release\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\codex;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>bin/$(ProjectName).exe</OutputFile>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>.\codex;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>bin/$(ProjectName).exe</OutputFile>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Action.cpp" />
+    <ClCompile Include="Animator.cpp" />
+    <ClCompile Include="Character.cpp" />
+    <ClCompile Include="ChunkDlgBar.cpp" />
+    <ClCompile Include="codex\cdxCDynamicBar.cpp" />
+    <ClCompile Include="codex\cdxCDynamicDialog.cpp" />
+    <ClCompile Include="codex\cdxCDynamicWnd.cpp" />
+    <ClCompile Include="codex\cdxCDynamicWndEx.cpp" />
+    <ClCompile Include="codex\cdxCSizeIconCtrl.cpp" />
+    <ClCompile Include="codex\scbarcf.cpp" />
+    <ClCompile Include="codex\scbarg.cpp" />
+    <ClCompile Include="codex\SizeCBar.cpp" />
+    <ClCompile Include="Debug.cpp" />
+    <ClCompile Include="Egg.cpp" />
+    <ClCompile Include="FlexFile.cpp" />
+    <ClCompile Include="Font.cpp" />
+    <ClCompile Include="Gump.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MapChunk.cpp" />
+    <ClCompile Include="MapComponent.cpp" />
+    <ClCompile Include="MapDlg.cpp" />
+    <ClCompile Include="PaletteDlgBar.cpp" />
+    <ClCompile Include="Schedule.cpp" />
+    <ClCompile Include="ShapeDlgBar.cpp" />
+    <ClCompile Include="ShapeFile.cpp">
+      <AssemblerOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AssemblyAndSourceCode</AssemblerOutput>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TimeSensitive.cpp" />
+    <ClCompile Include="U7Explorer.cpp" />
+    <ClCompile Include="U7ExplorerDoc.cpp" />
+    <ClCompile Include="U7ExplorerView.cpp" />
+    <ClCompile Include="UseCode.cpp">
+      <PreprocessToFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</PreprocessToFile>
+      <PreprocessSuppressLineNumbers Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</PreprocessSuppressLineNumbers>
+      <PreprocessToFile Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</PreprocessToFile>
+      <PreprocessSuppressLineNumbers Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</PreprocessSuppressLineNumbers>
+    </ClCompile>
+    <ClCompile Include="WorldClock.cpp" />
+    <ClCompile Include="WorldMap.cpp" />
+    <ClCompile Include="WorldView.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Action.h" />
+    <ClInclude Include="Animator.h" />
+    <ClInclude Include="Character.h" />
+    <ClInclude Include="ChunkDlgBar.h" />
+    <ClInclude Include="codex\cdxCDynamicBar.h" />
+    <ClInclude Include="codex\cdxCDynamicDialog.h" />
+    <ClInclude Include="codex\cdxCDynamicWnd.h" />
+    <ClInclude Include="codex\cdxCDynamicWndEx.h" />
+    <ClInclude Include="codex\cdxCSizeIconCtrl.h" />
+    <ClInclude Include="codex\scbarcf.h" />
+    <ClInclude Include="codex\scbarg.h" />
+    <ClInclude Include="codex\SizeCBar.h" />
+    <ClInclude Include="Debug.h" />
+    <ClInclude Include="Egg.h" />
+    <ClInclude Include="FlexFile.h" />
+    <ClInclude Include="Font.h" />
+    <ClInclude Include="fsa.h" />
+    <ClInclude Include="Gump.h" />
+    <ClInclude Include="HexDump.h" />
+    <ClInclude Include="ImageBuffer.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MapChunk.h" />
+    <ClInclude Include="MapComponent.h" />
+    <ClInclude Include="MapDlg.h" />
+    <ClInclude Include="PaletteDlgBar.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="Schedule.h" />
+    <ClInclude Include="ShapeDlgBar.h" />
+    <ClInclude Include="ShapeFile.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="StlAStar.h" />
+    <ClInclude Include="structs.h" />
+    <ClInclude Include="StrUtil.h" />
+    <ClInclude Include="TimeSensitive.h" />
+    <ClInclude Include="U7Explorer.h" />
+    <ClInclude Include="U7ExplorerDoc.h" />
+    <ClInclude Include="U7ExplorerView.h" />
+    <ClInclude Include="UseCode.h" />
+    <ClInclude Include="UsecodeValue.h" />
+    <ClInclude Include="WorldClock.h" />
+    <ClInclude Include="WorldMap.h" />
+    <ClInclude Include="WorldView.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="reflect.bmp" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\toolbar1.bmp" />
+    <Image Include="res\toolbar2.bmp" />
+    <Image Include="res\U7Explorer.ico" />
+    <Image Include="res\U7ExplorerDoc.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="U7Explorer.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\U7Explorer.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+    <Text Include="u7tech(1.1).txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="res\U7Explorer.manifest" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="U7Explorer.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
